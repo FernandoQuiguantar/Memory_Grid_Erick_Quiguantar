@@ -1,80 +1,116 @@
+
 .container {
     font-family: Arial, Helvetica, sans-serif;
     border-top: 1px solid gray;
-    padding: 5px;
+    padding: 10px;
+}
+
+
+.demo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 0;
+}
+
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+    height: 50px;
+    width: 50px;
+    margin-right: 5px;
+    border-radius: 5px;
+
+
+
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+.content.usado {
+    transform: scale(0.95);
+}
+
+
+.content.acierto {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+
+.content.error {
+    background-color: red;
+    color: white;
+    font-weight: bold;
     
 }
 
-.demo {
-      display: flex;
-      padding: 20px;
-      background-color: rgb(213, 224, 224);
-}
 
-.content {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid aqua(153, 207, 232);
-      height: 50px;
-      width: 50px; 
-      transition:background-color 1s, transform 1s; 
-      border-radius: 5px;
-}
 
-.fizz:hover {
-    background-color: rgb(235, 235, 83);
-
-}
-
-.juan {
-    background-color: brown;
-    }
-
-.buzz:hover {
-
-    transform: translateY(-5px);
-     
-}
-
-.fizzbuzz:hover {
-    background-color: rgb(225, 190, 53);
-    transform: rotate(5deg) translateY(-5px);
-}
-
-body{
+body {
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f3;
+    
 }
 
-h1{
-   padding: 20px;
+h1 {
+    padding: 20px;
+    text-align: center;
+
 }
 
-#controls{
-    margin: 10px;
+
+#controls {
+    justify-content: center;
+    margin: 10px auto;
     display: flex;
     background-color: gray;
+    padding: 10px;
+    border-radius: 10px;
+    gap: 10px;
 }
 
-.input-group{
-    margin-right: 10px;
-    padding: 5px;
+.input-group {
+    display: flex;
+    flex-direction: column;
+    color: white;
 }
 
-.input-group input{
+.input-group input {
     padding: 5px 10px;
     border: 1px solid grey;
     border-radius: 5px;
 }
 
-.input-group button{
+.input-group button {
     padding: 5px 10px;
     cursor: pointer;
-    background-color:cornflowerblue;
+    background-color: cornflowerblue;
     border: 1px solid rgb(74, 110, 177);
     border-radius: 5px;
+    color: white;
+    margin-top: 15px;
 }
 
-.input-group button:hover{
+.input-group button:hover {
     background-color: salmon;
+}
+
+
+
+#contadores {
+    justify-content: center;
+    margin: 15px auto;
+    display: flex;
+    gap: 25px;
+    font-size: 20px;
+}
+
+.content.amarillo {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
 }

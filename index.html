@@ -9,27 +9,35 @@
 </head>
 <body>
     
-        <h1>FIZZ - BUZZ</h1>
+        <h1>Memory Grid</h1>
    <div id="controls">
         <div class="input-group">
-            <label for="size">Dimensión (nxn):</label>
+            <label for="size">Tamaño </label>
             <input type="number" id="size" value="10" min="1" max="100">
         </div>
 
         <div class="input-group">
-            <label for="fizz-divisor">Divisor Fizz:</label>
-            <input type="number" id="fizz-divisor" value="2" min="1" max="100">
+            <label for="caja-cantidad">Caja:</label>
+            <input type="number" id="caja-cantidad" value="5" min="1" max="100">
         </div>
 
         <div class="input-group">
-            <label for="buzz-divisor">Divisor Buzz:</label>
-            <input type="number" id="buzz-divisor" value="3" min="1" max="100">
+            <label for="time">Segundo:</label>
+            <input type="number" id="time" value="3" min="1" max="100">
         </div>
+
         <div class="input-group">
-            <button id="generate-btn">Generar Matriz</button>
+            <button id="generate-btn">Iniciar</button>
         </div>
+  
     </div>
-    <main class="container"></main>        
+    <div id="contadores">
+        <p>Aciertos: <span id="aciertos">0</span></p>
+        <p>Errores: <span id="errores">0</span></p>
+     </div>  
+    <main class="container"></main> 
+
+ 
     </main>
 </body>
 </html>
